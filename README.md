@@ -1,5 +1,7 @@
 # SCIM Spec Graph
 
+[![CI](https://github.com/ryanspletzer/scim-spec-graph/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanspletzer/scim-spec-graph/actions/workflows/ci.yml)
+
 A graph of the SCIM (System for Cross-domain Identity Management) specifications and their references.
 
 ## Overview
